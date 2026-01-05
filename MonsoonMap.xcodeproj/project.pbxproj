@@ -1,0 +1,241 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6C8300000000000000000011 /* MonsoonMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000021 /* MonsoonMapApp.swift */; };
+		6C8300000000000000000012 /* FloodMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000022 /* FloodMapView.swift */; };
+		6C8300000000000000000013 /* FloodDrill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000023 /* FloodDrill.swift */; };
+		6C8300000000000000000014 /* PreparednessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000024 /* PreparednessView.swift */; };
+		6C8300000000000000000015 /* MonsoonTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000025 /* MonsoonTheme.swift */; };
+		6C8300000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6C8300000000000000000029 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6C8300000000000000000021 /* MonsoonMapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsoonMapApp.swift; sourceTree = "<group>"; };
+		6C8300000000000000000022 /* FloodMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloodMapView.swift; sourceTree = "<group>"; };
+		6C8300000000000000000023 /* FloodDrill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloodDrill.swift; sourceTree = "<group>"; };
+		6C8300000000000000000024 /* PreparednessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreparednessView.swift; sourceTree = "<group>"; };
+		6C8300000000000000000025 /* MonsoonTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonsoonTheme.swift; sourceTree = "<group>"; };
+		6C8300000000000000000029 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6C8300000000000000000033 /* MonsoonMap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MonsoonMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6C8300000000000000000041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6C8300000000000000000042 = {
+			isa = PBXGroup;
+			children = (
+				6C8300000000000000000043 /* MonsoonMap */,
+				6C8300000000000000000044 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6C8300000000000000000043 /* MonsoonMap */ = {
+			isa = PBXGroup;
+			children = (
+				6C8300000000000000000021 /* MonsoonMapApp.swift */,
+				6C8300000000000000000022 /* FloodMapView.swift */,
+				6C8300000000000000000023 /* FloodDrill.swift */,
+				6C8300000000000000000024 /* PreparednessView.swift */,
+				6C8300000000000000000025 /* MonsoonTheme.swift */,
+				6C8300000000000000000029 /* Assets.xcassets */,
+			);
+			path = MonsoonMap;
+			sourceTree = "<group>";
+		};
+		6C8300000000000000000044 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6C8300000000000000000033 /* MonsoonMap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6C8300000000000000000051 /* MonsoonMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C8300000000000000000092 /* Build configuration list for PBXNativeTarget "MonsoonMap" */;
+			buildPhases = (
+				6C8300000000000000000072 /* Sources */,
+				6C8300000000000000000041 /* Frameworks */,
+				6C8300000000000000000071 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = MonsoonMap;
+			productName = MonsoonMap;
+			productReference = 6C8300000000000000000033 /* MonsoonMap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6C8300000000000000000061 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 6C8300000000000000000091 /* Build configuration list for PBXProject "MonsoonMap" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6C8300000000000000000042;
+			productRefGroup = 6C8300000000000000000044 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6C8300000000000000000051 /* MonsoonMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6C8300000000000000000071 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C8300000000000000000019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6C8300000000000000000072 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C8300000000000000000011 /* MonsoonMapApp.swift in Sources */,
+				6C8300000000000000000012 /* FloodMapView.swift in Sources */,
+				6C8300000000000000000013 /* FloodDrill.swift in Sources */,
+				6C8300000000000000000014 /* PreparednessView.swift in Sources */,
+				6C8300000000000000000015 /* MonsoonTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6C8300000000000000000081 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6C8300000000000000000082 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6C8300000000000000000083 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Monsoon Map";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.monsoonmap.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6C8300000000000000000084 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Monsoon Map";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.monsoonmap.prototype;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6C8300000000000000000091 /* Build configuration list for PBXProject "MonsoonMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C8300000000000000000081 /* Debug */,
+				6C8300000000000000000082 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6C8300000000000000000092 /* Build configuration list for PBXNativeTarget "MonsoonMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C8300000000000000000083 /* Debug */,
+				6C8300000000000000000084 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6C8300000000000000000061 /* Project object */;
+}
